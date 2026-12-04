@@ -37,3 +37,5 @@ Também conta com um **simulador integrado no próprio site**, permitindo testar
 3. **Conectar:** Clique no botão de conectar serial no painel e selecione a porta COM do Arduino (`9600` baud).
 4. **Áudios:** Carregue os arquivos `.mp3` pelos botões do painel ou deixe-os na mesma pasta do HTML.
 5. **Operação:** Digite `1234567` para armar a C4 e `1234567` novamente durante a contagem para desarmar.
+
+Como suporte usei essa montagem https://www.tinkercad.com/things/bj9ZTnkJzWy-csgo-cs2-bomb
